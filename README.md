@@ -17,9 +17,13 @@ During my 2026 internship at Myco Pet in Canada, I worked across the storefront,
 
 ## Product outcomes
 
+- **Myco Pet — Canada (2026)** — Developed and deployed a bilingual AI-powered shopping assistant and two Shopify customer account applications. Implemented cloud-based backend services, automated regression testing, API validation and production monitoring. Delivered technical documentation and operational handover.
+
 - **Hites** — Led a cross-functional team of more than 20 people. After we introduced new payment options, revenue grew 15% in six months.
-- **Ripley Chile** — Reduced stockouts by 70% through predictive analytics and automated replenishment. Later, I founded RipleyLabs and helped deliver more than 50 product releases.
+
 - **Principal Financial Group** — Led work on digital and assisted sales channels. Digital adoption rose from 30% to 52% in six months.
+
+- **Ripley Chile** — Reduced stockouts by 70% through predictive analytics and automated replenishment. Later, I founded RipleyLabs and helped deliver more than 50 product releases.
 
 ## Selected work
 
